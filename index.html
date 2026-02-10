@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Md Aliahasan Jim - Flutter Developer, Nature Lover, Tech Enthusiast, and Problem Solver. View my portfolio and projects.">
+    <title>Aliahasan Jim | Flutter Developer & Explorer</title>
+    <link rel="stylesheet" href="styles.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="#" class="nav-logo">
+                <span class="logo-text">jim69</span><span class="logo-dot">.com</span>
+            </a>
+
+            <div class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li class="nav-item">
+                        <a href="#home" class="nav-link active">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#projects" class="nav-link">Projects</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#about" class="nav-link">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#gallery" class="nav-link">Gallery</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#shop" class="nav-link">Shop</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#contact" class="nav-link contact-btn">Contact</a>
+                    </li>
+                </ul>
+                <div class="nav-close" id="nav-close">
+                    <i class="fas fa-times"></i>
+                </div>
+            </div>
+
+            <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
+                <i class="fas fa-moon" id="theme-icon"></i>
+            </button>
+
+            <div class="nav-toggle" id="nav-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-container container">
+            <div class="hero-content">
+                <div class="hero-subtitle">Hello, I'm</div>
+                <h1 class="hero-title">Md Aliahasan Jim</h1>
+                <h3 class="hero-tagline">
+                    I am a <span class="typewriter" id="typewriter"></span><span class="cursor">|</span>
+                </h3>
+                <p class="hero-description">
+                    Bridging creativity with technology. Creating seamless Flutter apps while exploring the beauty of
+                    nature.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">
+                        <i class="fas fa-folder-open"></i> View Projects
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">
+                        <i class="fas fa-paper-plane"></i> Hire Me
+                    </a>
+                </div>
+                <div class="hero-socials">
+                    <a href="https://github.com/heyjim69" target="_blank" rel="noopener noreferrer" class="social-link"
+                        aria-label="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://www.facebook.com/heyjim69/" target="_blank" rel="noopener noreferrer"
+                        class="social-link" aria-label="Facebook">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="https://wa.me/8801930687934" target="_blank" rel="noopener noreferrer" class="social-link"
+                        aria-label="WhatsApp">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                    <a href="https://www.instagram.com/heyyjim69" target="_blank" rel="noopener noreferrer"
+                        class="social-link" aria-label="Instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="https://x.com/heyjim69" target="_blank" rel="noopener noreferrer" class="social-link"
+                        aria-label="X">
+                        <i class="fab fa-x-twitter"></i>
+                    </a>
+                    <a href="https://t.me/heyjim69" target="_blank" rel="noopener noreferrer" class="social-link"
+                        aria-label="Telegram">
+                        <i class="fab fa-telegram"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="profile-container">
+                    <div class="profile-ring"></div>
+                    <div class="profile-ring ring-2"></div>
+                    <div class="profile-blob"></div>
+                    <div class="profile-picture">
+                        <img src="profile.png" alt="Md Aliahasan Jim"
+                            style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="floating-icons">
+                        <span class="float-icon icon-1"><i class="fab fa-flutter"></i></span>
+                        <span class="float-icon icon-2"><i class="fas fa-leaf"></i></span>
+                        <span class="float-icon icon-3"><i class="fas fa-code"></i></span>
+                        <span class="float-icon icon-4"><i class="fas fa-lightbulb"></i></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <a href="#projects" class="scroll-down">
+                <i class="fas fa-chevron-down"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- Featured Projects Section -->
+    <section class="projects" id="projects">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Portfolio</span>
+                <h2 class="section-title">Featured Projects</h2>
+            </div>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <article class="project-card" onclick="window.location.href='#project-detail'">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <i class="fas fa-mobile-alt"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <span class="view-project">View Project <i class="fas fa-arrow-right"></i></span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Flutter Weather App 🌤️</h3>
+                        <p class="project-description">A beautiful weather application with real-time data, animated
+                            backgrounds, and location-based forecasts.</p>
+                        <div class="project-tags">
+                            <span class="tag">Flutter</span>
+                            <span class="tag">Dart</span>
+                            <span class="tag">API</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 2 -->
+                <article class="project-card" onclick="window.location.href='#project-detail'">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <i class="fas fa-tasks"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <span class="view-project">View Project <i class="fas fa-arrow-right"></i></span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Task Manager Pro 📋</h3>
+                        <p class="project-description">A productivity app with task scheduling, reminders, and beautiful
+                            UI for managing daily activities.</p>
+                        <div class="project-tags">
+                            <span class="tag">Flutter</span>
+                            <span class="tag">Firebase</span>
+                            <span class="tag">Hive</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 3 -->
+                <article class="project-card" onclick="window.location.href='#project-detail'">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <i class="fas fa-camera"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <span class="view-project">View Project <i class="fas fa-arrow-right"></i></span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Nature Gallery 🌿</h3>
+                        <p class="project-description">A photo gallery app showcasing nature photography with smooth
+                            animations and offline capabilities.</p>
+                        <div class="project-tags">
+                            <span class="tag">Flutter</span>
+                            <span class="tag">Cached Images</span>
+                            <span class="tag">Animations</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 4 -->
+                <article class="project-card" onclick="window.location.href='#project-detail'">
+                    <div class="project-image">
+                        <div class="project-placeholder">
+                            <i class="fas fa-comments"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <span class="view-project">View Project <i class="fas fa-arrow-right"></i></span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Chat Connect 💬</h3>
+                        <p class="project-description">Real-time messaging app with end-to-end encryption, media
+                            sharing, and beautiful chat bubbles.</p>
+                        <div class="project-tags">
+                            <span class="tag">Flutter</span>
+                            <span class="tag">Firebase</span>
+                            <span class="tag">WebSocket</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Get to Know</span>
+                <h2 class="section-title">Who is Aliahasan Jim?</h2>
+            </div>
+            <div class="about-content">
+                <div class="about-image">
+                    <div class="about-img-container">
+                        <img src="profile2.png" alt="Md Aliahasan Jim"
+                            style="width: 100%; height: 100%; object-fit: cover; border-radius: var(--radius-lg);">
+                        <div class="about-decoration"></div>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <p class="greeting">Assalamu Alaikum! 👋</p>
+                    <p>
+                        My name is <strong>Md Aliahasan Jim</strong>. I am a passionate <strong>Flutter
+                            Developer</strong> from Bangladesh with a deep love for creating beautiful, functional
+                        mobile applications that make a difference.
+                    </p>
+                    <p>
+                        Beyond coding, I find peace and inspiration in nature. Whether it's capturing the golden sunset,
+                        observing the play of light through leaves, or simply enjoying a quiet moment by the water –
+                        nature teaches me patience, observation, and appreciation for the small things in life.
+                    </p>
+                    <p>
+                        As a <strong>Tech Enthusiast</strong> and <strong>Problem Solver</strong>, I believe in
+                        continuous learning and pushing boundaries. Every challenge is an opportunity to grow, and every
+                        project is a chance to create something meaningful.
+                    </p>
+                    <div class="about-highlights">
+                        <div class="highlight-item">
+                            <i class="fas fa-leaf"></i>
+                            <span>Nature Lover</span>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fas fa-microchip"></i>
+                            <span>Tech Enthusiast</span>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fas fa-puzzle-piece"></i>
+                            <span>Problem Solver</span>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fab fa-flutter"></i>
+                            <span>Flutter Developer</span>
+                        </div>
+                    </div>
+                    <a href="#contact" class="btn btn-primary">
+                        <i class="fas fa-envelope"></i> Let's Connect
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Nature Gallery Section -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <h2 class="section-title">Nature Gallery</h2>
+            <p class="section-subtitle">Capturing the beauty of our natural world 🌿</p>
+
+            <div class="gallery-filters">
+                <button class="gallery-filter active" data-filter="all">All</button>
+                <button class="gallery-filter" data-filter="landscape">Landscape</button>
+                <button class="gallery-filter" data-filter="forest">Forest</button>
+                <button class="gallery-filter" data-filter="water">Water</button>
+                <button class="gallery-filter" data-filter="sky">Sky</button>
+            </div>
+
+            <div class="gallery-grid" id="gallery-grid">
+                <div class="gallery-item" data-category="landscape">
+                    <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=600&h=400&fit=crop"
+                        alt="Mountain landscape with lake" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-caption">Mountain Serenity</span>
+                        <i class="fas fa-expand"></i>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="forest">
+                    <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=600&h=400&fit=crop"
+                        alt="Sunlit forest path" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-caption">Sunlit Forest</span>
+                        <i class="fas fa-expand"></i>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="water">
+                    <img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?w=600&h=400&fit=crop"
+                        alt="Ocean waves" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-caption">Ocean Waves</span>
+                        <i class="fas fa-expand"></i>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="sky">
+                    <img src="https://images.unsplash.com/photo-1475924156734-496f6cac6ec1?w=600&h=400&fit=crop"
+                        alt="Golden sunset" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-caption">Golden Sunset</span>
+                        <i class="fas fa-expand"></i>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="forest">
+                    <img src="https://images.unsplash.com/photo-1448375240586-882707db888b?w=600&h=400&fit=crop"
+                        alt="Misty forest" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-caption">Misty Forest</span>
+                        <i class="fas fa-expand"></i>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="water">
+                    <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600&h=400&fit=crop"
+                        alt="Tropical beach" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-caption">Tropical Paradise</span>
+                        <i class="fas fa-expand"></i>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="landscape">
+                    <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=600&h=400&fit=crop"
+                        alt="Valley fog" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-caption">Valley Fog</span>
+                        <i class="fas fa-expand"></i>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="sky">
+                    <img src="https://images.unsplash.com/photo-1495616811223-4d98c6e9c869?w=600&h=400&fit=crop"
+                        alt="Northern lights" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-caption">Aurora Borealis</span>
+                        <i class="fas fa-expand"></i>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="water">
+                    <img src="https://images.unsplash.com/photo-1432405972618-c60b0225b8f9?w=600&h=400&fit=crop"
+                        alt="Waterfall" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-caption">Hidden Waterfall</span>
+                        <i class="fas fa-expand"></i>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="landscape">
+                    <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600&h=400&fit=crop"
+                        alt="Mountain road" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-caption">Mountain Road</span>
+                        <i class="fas fa-expand"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" id="lightbox-close">
+            <i class="fas fa-times"></i>
+        </button>
+        <button class="lightbox-nav lightbox-prev" id="lightbox-prev">
+            <i class="fas fa-chevron-left"></i>
+        </button>
+        <button class="lightbox-nav lightbox-next" id="lightbox-next">
+            <i class="fas fa-chevron-right"></i>
+        </button>
+        <div class="lightbox-content">
+            <img src="" alt="" id="lightbox-img">
+            <p class="lightbox-caption" id="lightbox-caption"></p>
+        </div>
+    </div>
+
+    <!-- Shop CTA Section -->
+    <section class="shop-cta" id="shop">
+        <div class="container">
+            <div class="shop-card">
+                <div class="shop-icon">
+                    <i class="fas fa-shopping-bag"></i>
+                </div>
+                <h2 class="shop-title">Want to buy anything?</h2>
+                <p class="shop-subtitle">Shop here</p>
+                <a href="https://niyejaw.com" target="_blank" rel="noopener noreferrer"
+                    class="btn btn-primary shop-btn">
+                    <i class="fas fa-store"></i> Visit Niyejaw.com
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-card">
+                <h2 class="contact-title">Let's Build Something Great!</h2>
+                <p class="contact-description">
+                    Have a project in mind? Drop me a line at:
+                    <a href="mailto:heyyjim69@gmail.com" class="email-link">
+                        <i class="fas fa-link"></i> heyyjim69@gmail.com
+                    </a>
+                    <br>My inbox is always open.
+                </p>
+                <div class="contact-buttons">
+                    <a href="mailto:heyyjim69@gmail.com" class="btn btn-outline">
+                        <i class="fas fa-envelope"></i> Email me
+                    </a>
+                    <a href="https://wa.me/8801930687934" target="_blank" rel="noopener noreferrer"
+                        class="btn btn-outline">
+                        <i class="fab fa-whatsapp"></i> WhatsApp
+                    </a>
+                    <a href="https://t.me/heyjim69" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+                        <i class="fab fa-telegram"></i> Telegram
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p class="copyright">© 2026 Md Aliahasan Jim. All rights reserved.</p>
+                <div class="footer-socials">
+                    <a href="https://github.com/heyjim69" target="_blank" rel="noopener noreferrer"
+                        class="footer-social" aria-label="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://www.instagram.com/heyyjim69" target="_blank" rel="noopener noreferrer"
+                        class="footer-social" aria-label="Instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="https://www.facebook.com/heyjim69/" target="_blank" rel="noopener noreferrer"
+                        class="footer-social" aria-label="Facebook">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="https://x.com/heyjim69" target="_blank" rel="noopener noreferrer" class="footer-social"
+                        aria-label="X">
+                        <i class="fab fa-x-twitter"></i>
+                    </a>
+                    <a href="https://t.me/heyjim69" target="_blank" rel="noopener noreferrer" class="footer-social"
+                        aria-label="Telegram">
+                        <i class="fab fa-telegram"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
